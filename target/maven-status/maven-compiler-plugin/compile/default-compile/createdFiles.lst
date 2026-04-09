@@ -1,0 +1,8 @@
+com\example\runtempconvertor\dto\SpeedResponse.class
+com\example\runtempconvertor\dto\SpeedRequest.class
+com\example\runtempconvertor\RunTempConvertorApplication.class
+com\example\runtempconvertor\controller\SpeedController.class
+com\example\runtempconvertor\dto\PingResponse.class
+com\example\runtempconvertor\exception\GlobalExceptionHandler.class
+com\example\runtempconvertor\dto\ErrorResponse.class
+com\example\runtempconvertor\service\SpeedConverterService.class
